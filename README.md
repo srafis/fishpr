@@ -1,3 +1,24 @@
+> [!IMPORTANT]
+> **This project has moved to [getyap/yap](https://github.com/getyap/yap) and this repository is archived.**
+>
+> **fishpr** has been merged into **[Yap](https://yap.mohiwalla.com)** — the unified native voice dictation app for **macOS, Windows, and Linux (KDE Plasma / Wayland)**. All new releases, fixes, and features now ship from [`getyap/yap`](https://github.com/getyap/yap).
+>
+> ### Migrating from fishpr to Yap on Linux
+>
+> 1. Install Yap:
+>    ```bash
+>    curl -fsSL https://raw.githubusercontent.com/getyap/yap/main/linux/install.sh | bash
+>    ```
+>    *(See the [Yap Releases](https://github.com/getyap/yap/releases) page for prebuilt binaries and Arch `PKGBUILD`.)*
+> 2. *(Optional)* Keep your existing dictation history:
+>    ```bash
+>    mkdir -p ~/.local/share/yap/history
+>    cp -n ~/.local/share/fishpr/history/* ~/.local/share/yap/history/
+>    ```
+> 3. Uninstall `fishpr` / `fishpr-bin` and disable its autostart entry so shortcuts don't conflict.
+
+---
+
 <p align="center">
   <img src="assets/icon.png" width="160" alt="fishpr">
 </p>
